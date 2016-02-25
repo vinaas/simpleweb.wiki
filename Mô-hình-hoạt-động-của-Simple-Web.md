@@ -1,3 +1,5 @@
+**SimpleWeb đáp ứng hầu hết các nhu cầu Website của khách hàng: từ các trang web giới thiệu công ty sản phẩm, trang blog cá nhân đơn giản tới các trang thương mai điện tử phức tạp, từ các trang vài ngàn truy cập tới trang cả triệu lượt truy cập ngày.**
+
 ### Mục đích hướng tới
 
 Đơn giản, tối ưu, rút ngắn thời gian phát triển một website, đáp ứng các tiêu chí
@@ -8,6 +10,7 @@
 * Tối ưu khi vận hành (thông tin nhanh nhất tới người xem)
   
 ### Những ưu điểm vượt trội
+
 
 Website xây dựng theo mô hình Simple Web có những ưu điểm nổi bật như:
 
