@@ -11,7 +11,7 @@ Kế thừa để phát triển AdminCP cho thay đổi thông tin cho website s
 
 #### Hệ thống áp dụng:
 
-git.vinaas.com
+[git.vinaas.com](http://git.vinaas.com)
 
 #### Lợi ích
 ##### Tận dụng được code có sẵn: 
