@@ -8,9 +8,9 @@
 * layout được chia theo từng block (header, footer,...)
 * layout được convert sang những định dạng dễ phát triển (.jade,  sass, coffee,...)
 
-2. Website tối ưu (minify css,js, html) trước khi public
+1. Website tối ưu (minify css,js, html) trước khi public
 
 * Cách sử dụng plugins của docpad để minify
 * Cách sử dụng tools khác để minify
  
-3. Tích hợp phần full-text search sử dụng [lunr.js](https://github.com/brockfanning/docpad-plugin-lunr)
+1. Tích hợp phần full-text search sử dụng [lunr.js](https://github.com/brockfanning/docpad-plugin-lunr)
