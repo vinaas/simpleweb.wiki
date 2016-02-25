@@ -17,6 +17,6 @@
 
 2. Copy code từ 2 folder /dist/* và /jspm_packages/* vào thư mục /export
 
-3. push code mới trong /export vào git   https://github.com/vinaas/admincenter_webapp.git
+3. push code mới trong /export vào git   https://git.vinaas.com/admincenter_webapp.git với các
 
 user:  thinnv  hoặc tungpt  hoặc hungnv
