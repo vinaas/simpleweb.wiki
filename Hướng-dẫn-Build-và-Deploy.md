@@ -1,3 +1,6 @@
+## User:  thinnv  hoặc tungpt  hoặc hungnv [http://git.vinaas.com](http://git.vinaas.com)
+## chỉ cần push lên, server sẽ cập nhật version mới. Nếu việc cập nhật không xảy ra, thì báo Bảo biết.
+
 ### Cách triên khai lên admincenter.vinaas.com
 
 1. Sau khi build, và test chạy ổn, thực hiện bước bên dưới:
@@ -16,8 +19,6 @@
 2. Copy code từ 2 folder /dist/* và /jspm_packages/* vào thư mục /export
 
 3. push code mới trong /export vào git   https://git.vinaas.com/admincenter_webapp.git với các
-
-user:  thinnv  hoặc tungpt  hoặc hungnv
 
 ### Cách triên khai lên api-admincenter.vinaas.com
 
