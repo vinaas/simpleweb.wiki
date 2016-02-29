@@ -4,6 +4,17 @@ Khác với các mô hình phát triển website khác, SimpleWeb hướng tới
 
 Người lập trình web chỉ cần có kĩ năng lập trình HTML, CSS và Javascript là có thể xây dựng được website đẹp, khác biệt và tối ưu trong hoạt động, hoàn toàn độc lập với framework sẽ sử dụng ở phía server. Những vấn đề phức tạp còn lại, SimpleWeb sẽ tự động thực hiện với vài thao tác tích hợp cơ bản
 
+### SimpleWeb hoạt động như thế nào?
+
+Khách hàng có nhu cầu sẽ gặp gỡ với cộng đồng lập trình giao diện, mô tả yêu cầu về website mong muốn. Giao diện sẽ được thiết kế để đáp ứng chính xác nhất những yêu cầu đưa ra và được lập trình trên nền tảng SimpleWeb để hoạt động độc lập trên máy tính cá nhân. SimpleWeb hỗ trợ các lập trình viên tối ưu website vừa xây dựng,
+khiến chúng đẹp hơn, hoạt động mượt mà hơn và cũng như tương thích với mobile.
+
+Sau khi hoàn thành, website sẽ dễ dàng triển khai lên server của SimpleWeb hoặc lựa chọn triển khai trên các dịch vụ khác chỉ với vài thao tác đơn giản, mà không cần kiến thức chuyên môn về network, database hay ngôn ngữ lập trình server.
+
+SimpleWeb tối giản hết các vấn đề này, giúp lập trình viên chuyên tâm vào giao diện, mang lại trải nghiệm người dùng tốt nhất.
+
+SimpleWeb hướng tới cộng đồng website đẹp, khác biệt và tối ưu về hoạt động.
+
 ### Xây dựng website sử dụng SimpleWeb
 
 #### I. Bắt đầu xây dựng website sử dụng SimpleWeb skeleton
