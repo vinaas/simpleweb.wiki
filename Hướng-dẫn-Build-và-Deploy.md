@@ -1,5 +1,3 @@
-## Hướng dẫn Build và Deploy AdminCenter
-
 ### Cách triên khai lên admincenter.vinaas.com
 
 1. Sau khi build, và test chạy ổn, thực hiện bước bên dưới:
@@ -20,3 +18,12 @@
 3. push code mới trong /export vào git   https://git.vinaas.com/admincenter_webapp.git với các
 
 user:  thinnv  hoặc tungpt  hoặc hungnv
+
+### Cách triên khai lên api-admincenter.vinaas.com
+
+1. Build MVC thành công
+2. Public sang thu mục /public
+3. push toàn bộ thư mục /public lên http://git.vinaas.com/admincenter_api.git
+
+** Lưu ý là đang build theo dạng Release/ x64, cẩn thận khi build trên máy khác.
+Nếu bị lỗi thì roll back và push lên lại**
