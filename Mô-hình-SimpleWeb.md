@@ -13,7 +13,7 @@ Sau khi hoàn thành, website sẽ dễ dàng triển khai lên server của Sim
 
 SimpleWeb tối giản hết các vấn đề này, giúp lập trình viên chuyên tâm vào giao diện, mang lại trải nghiệm người dùng tốt nhất.
 
-SimpleWeb hướng tới cộng đồng website đẹp, khác biệt và tối ưu về hoạt động.
+**SimpleWeb hướng tới cộng đồng website chuyên nghiệp với giao diện đẹp, khác biệt và tối ưu hoạt động trên mobile.**
 
 ### Xây dựng website sử dụng SimpleWeb
 
