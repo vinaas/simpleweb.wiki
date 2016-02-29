@@ -1,5 +1,7 @@
-## User:  thinnv  hoặc tungpt  hoặc hungnv [http://git.vinaas.com](http://git.vinaas.com)
-## chỉ cần push lên, server sẽ cập nhật version mới. Nếu việc cập nhật không xảy ra, thì báo Bảo biết.
+### Chú ý:
+1. **User:  thinnv  hoặc tungpt  hoặc hungnv [http://git.vinaas.com](http://git.vinaas.com)**
+
+2. **chỉ cần push lên, server sẽ cập nhật version mới. Nếu việc cập nhật không xảy ra, thì báo Bảo biết.**
 
 ### Cách triên khai lên admincenter.vinaas.com
 
